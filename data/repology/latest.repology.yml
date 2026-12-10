@@ -17,7 +17,7 @@
   binname: atomicparsley
   visiblename: atomicparsley
   version: 20240608.083822.1ed9031
-  origversion: 20240608.083822.1ed9031-1
+  origversion: 20240608.083822.1ed9031-2
   status: newest
   summary: Command line program for reading, parsing and setting metadata in MPEG-4 files
   licenses:
@@ -33,6 +33,13 @@
   summary: Command line program for reading, parsing and setting metadata in MPEG-4 files
   licenses:
     - GPL-2.0-or-later
+- repo: homebrew
+  srcname: atomicparsley
+  visiblename: atomicparsley
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: MPEG-4 command-line tool
 - repo: chocolatey
   binname: atomicparsley
   visiblename: AtomicParsley (Portable)
@@ -132,7 +139,7 @@
   binname: atomicparsley
   visiblename: multimedia/atomicparsley
   version: 20240608.083822.1ed9031
-  origversion: null
+  origversion: 20240608.083822.1ed9031_1
   status: newest
   summary: Command line program for reading parsing and setting MP4/M4A metadata
   maintainers:
@@ -154,13 +161,6 @@
   origversion: null
   status: newest
   summary: MPEG-4 command-line tool
-- repo: homebrew
-  srcname: atomicparsley
-  visiblename: atomicparsley
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: MPEG-4 command-line tool
 - repo: kali_rolling
   subrepo: main
   srcname: atomicparsley
@@ -175,12 +175,12 @@
   categories:
     - video
 - repo: macports
-  srcname: multimedia/AtomicParsley
-  binname: AtomicParsley
-  visiblename: AtomicParsley
-  version: 20240608.083822.1ed9031
+  srcname: multimedia/AtomicParsley-devel
+  binname: AtomicParsley-devel
+  visiblename: AtomicParsley-devel
+  version: "20241205"
   origversion: null
-  status: newest
+  status: ignored
   summary: MPEG-4 command line tool
   maintainers:
     - nomaintainer@macports.org
@@ -189,12 +189,12 @@
   categories:
     - multimedia
 - repo: macports
-  srcname: multimedia/AtomicParsley-devel
-  binname: AtomicParsley-devel
-  visiblename: AtomicParsley-devel
-  version: "20241205"
+  srcname: multimedia/AtomicParsley
+  binname: AtomicParsley
+  visiblename: AtomicParsley
+  version: 20240608.083822.1ed9031
   origversion: null
-  status: ignored
+  status: newest
   summary: MPEG-4 command line tool
   maintainers:
     - nomaintainer@macports.org
@@ -258,7 +258,7 @@
   binname: atomicparsley
   visiblename: atomicparsley
   version: 20240608.083822.1ed9031
-  origversion: 20240608.083822.1ed9031-1
+  origversion: 20240608.083822.1ed9031-2
   status: newest
   summary: Command line program for reading, parsing and setting metadata in MPEG-4 files
   licenses:
@@ -308,6 +308,17 @@
   licenses:
     - GPL-2.0-or-later
 - repo: nix_stable_26_05
+  srcname: atomicparsley
+  visiblename: atomicparsley
+  version: 20240608.083822.1ed9031
+  origversion: null
+  status: newest
+  summary: CLI program for reading, parsing and setting metadata into MPEG-4 files
+  maintainers:
+    - pjones@devalot.com
+  licenses:
+    - GPL-2.0-or-later
+- repo: nix_stable_26_11
   srcname: atomicparsley
   visiblename: atomicparsley
   version: 20240608.083822.1ed9031
@@ -414,24 +425,6 @@
   srcname: atomicparsley
   binnames:
     - atomicparsley
-    - atomicparsley-debuginfo
-    - atomicparsley-debugsource
-  visiblename: atomicparsley
-  version: "20221229"
-  origversion: 20221229-1
-  status: legacy
-  summary: Command-Line Program to Read and Set iTunes-style Metadata Tags
-  maintainers:
-    - angrypenguinpoland@gmail.com
-  licenses:
-    - GPLv2
-  categories:
-    - Sound
-- repo: openmandriva_cooker
-  subrepo: main/release
-  srcname: atomicparsley
-  binnames:
-    - atomicparsley
   visiblename: atomicparsley
   version: "20240608"
   origversion: 20240608-1
@@ -443,17 +436,6 @@
     - GPLv2
   categories:
     - Sound
-- repo: parabola
-  subrepo: extra
-  srcname: atomicparsley
-  binname: atomicparsley
-  visiblename: atomicparsley
-  version: 20240608.083822.1ed9031
-  origversion: 20240608.083822.1ed9031-1
-  status: newest
-  summary: Command line program for reading, parsing and setting metadata in MPEG-4 files
-  licenses:
-    - GPL-2.0-or-later
 - repo: parrot
   subrepo: parrot/main
   srcname: atomicparsley
@@ -632,7 +614,7 @@
   status: outdated
   summary: A program for manipulating metadata within MPEG-4 files
   maintainers:
-    - algent@protonmail.com
+    - clint@eschberger.info
   licenses:
     - GPL-2.0-or-later
   categories:
@@ -646,7 +628,7 @@
   status: outdated
   summary: Debug symbols for atomicparsley
   maintainers:
-    - algent@protonmail.com
+    - clint@eschberger.info
   licenses:
     - GPL-2.0-or-later
   categories:
@@ -778,6 +760,16 @@
     - orphan@voidlinux.org
   licenses:
     - GPL-2.0-or-later
+- repo: pclinuxos
+  srcname: atomicparsley
+  visiblename: atomicparsley
+  version: 0.9.6
+  origversion: 0.9.6-1pclos2020
+  status: outdated
+  summary: Command-line program to read and set MPEG-4 tags compatible with iPod/iTunes
+  categories:
+    - Sound
+  vulnerable: true
 - repo: aosc
   srcname: app-multimedia/atomicparsley
   binname: atomicparsley
@@ -846,23 +838,6 @@
     - dr@jones.dk
   categories:
     - video
-  vulnerable: true
-- repo: fedora_39
-  subrepo: release
-  srcname: AtomicParsley
-  binnames:
-    - AtomicParsley
-    - AtomicParsley-debuginfo
-    - AtomicParsley-debugsource
-  visiblename: AtomicParsley
-  version: 0.9.5
-  origversion: 0.9.5-22.fc39
-  status: outdated
-  summary: Command-line program to read and set MPEG-4 tags compatible with iPod/iTunes
-  licenses:
-    - GPLv2+
-  categories:
-    - Unspecified
   vulnerable: true
 - repo: fedora_40
   subrepo: release
@@ -1051,31 +1026,6 @@
   vulnerable: true
 - repo: pardus_21
   subrepo: main
-  srcname: atomicparsley
-  binnames:
-    - atomicparsley
-  visiblename: atomicparsley
-  version: 0.9.6
-  origversion: 0.9.6-2
-  status: outdated
-  maintainers:
-    - debian-multimedia@lists.debian.org
-    - dr@jones.dk
-  categories:
-    - video
-  vulnerable: true
-- repo: pclinuxos
-  srcname: atomicparsley
-  visiblename: atomicparsley
-  version: 0.9.6
-  origversion: 0.9.6-1pclos2020
-  status: outdated
-  summary: Command-line program to read and set MPEG-4 tags compatible with iPod/iTunes
-  categories:
-    - Sound
-  vulnerable: true
-- repo: pureos_amber
-  subrepo: amber/main
   srcname: atomicparsley
   binnames:
     - atomicparsley
